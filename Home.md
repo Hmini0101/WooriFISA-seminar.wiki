@@ -1,1 +1,4 @@
-Welcome to the WooriFISA-seminar wiki!
+# Daily Scrum
+
+## 박현민
+ㅇㄹㅇㄹㅇㄹㅇㄹㅇㄹ
