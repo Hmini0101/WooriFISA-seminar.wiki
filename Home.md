@@ -1,4 +1,4 @@
-# Daily Scrum
+## Daily Scrum
 
-## 박현민
+### 박현민
 ㅇㄹㅇㄹㅇㄹㅇㄹㅇㄹ
